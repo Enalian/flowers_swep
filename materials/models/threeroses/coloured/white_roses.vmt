@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/threeroses/coloured/white_roses"
+	"$bumpmap" "models/threeroses/coloured/normal"
+	
+	"$phong" "1"
+	"$phongboost" ".2"
+	"$phongfresnelranges" "[0.15 0.5 1]"
+}
